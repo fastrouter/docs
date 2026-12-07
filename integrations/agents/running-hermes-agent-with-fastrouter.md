@@ -29,22 +29,63 @@ Pick the one that matches where you're starting from. Please make sure you have 
 
 #### A. One-line install script
 
-In the below commands, replace <mark style="color:green;">$API\_KEY</mark> with your actual fastrouter api key.
+The script registers FastRouter as a provider in Hermes. Your API key stays in an environment variable: it is never passed to the script, written to your config file, or printed.
 
-```zsh
-curl -fsSL https://fastrouter.ai/hermes/install-fastrouter.sh | sh -s -- $API_KEY
+**1. Set your API key as an environment variable.** Add this line to your shell profile (`~/.zshrc`, `~/.bashrc`, or similar):
+
+```bash
+export FASTROUTER_API_KEY="<your key from https://fastrouter.ai>"
 ```
 
-Or download, inspect, then run
+Then open a new terminal so the variable is loaded.
+
+**2. Run the install script.**
+
+```bash
+curl -fsSL https://fastrouter.ai/hermes/install-fastrouter.sh | sh
+```
+
+If you'd rather read the script before running it:
 
 ```bash
 curl -fsSL https://fastrouter.ai/hermes/install-fastrouter.sh -o install-fastrouter.sh
 less install-fastrouter.sh
-chmod +x install-fastrouter.sh
-./install-fastrouter.sh $API_KEY
+sh install-fastrouter.sh
 ```
 
-The script registers the provider, sets `fastrouter/auto` as your default model, enables cost display, and verifies the result.
+The script:
+
+* Registers FastRouter as `custom:fastrouter`, storing only the variable's name (`key_env: FASTROUTER_API_KEY`) in `config.yaml`
+* Checks that your key works, without printing it
+* Leaves your current default model and settings as they are
+
+**Options**
+
+| Option          | What it does                                    |
+| --------------- | ----------------------------------------------- |
+| `--set-default` | Also makes `fastrouter/auto` your default model |
+| `--show-cost`   | Also turns on cost display in Hermes            |
+
+To pass options with the one-line command, add `-s --` before them:
+
+```bash
+curl -fsSL https://fastrouter.ai/hermes/install-fastrouter.sh | sh -s -- --set-default --show-cost
+```
+
+**3. Start using FastRouter.** If a Hermes chat is already open, run `/reset` or restart Hermes. Then either pick a FastRouter model with `/model`, or use it for one chat:
+
+```bash
+hermes chat --provider custom:fastrouter -m <model>
+```
+
+##### Troubleshooting
+
+| Message                                   | What to do                                                                                  |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `FASTROUTER_API_KEY is not set`           | Add the `export` line to your shell profile, open a new terminal, and run the script again. |
+| `Key rejected (HTTP 401)` or `(HTTP 403)` | The key is wrong or revoked. Fix the value in your shell profile and open a new terminal.   |
+| `account has no credits (HTTP 402)`       | Add credits at https://fastrouter.ai.                                                       |
+| `hermes was not found on your PATH`       | Install Hermes Agent first, then check with `hermes --version`.                             |
 
 #### B. Manual hermes config set
 
