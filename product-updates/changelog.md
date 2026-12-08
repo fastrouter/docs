@@ -6,10 +6,90 @@ icon: gem
 # Changelog
 
 {% updates format="full" %}
+{% update date="2026-12-01" %}
+## Added Gemini Decision Model & Image Input for JEV
+
+**Gemini Decision Model** — Use `gemini-decision-1` with the SystemOne and Decisions endpoints to get typed, structured decisions from Gemini, alongside JEV and the OpenAI Decisions API.
+
+**Image input for JEV** — The SystemOne and Decisions APIs now accept images. Classify, moderate and score visual content with the same typed questions you already use for text.
+
+[https://docs.fastrouter.ai/explore-features/decisions-models/decision-models](https://docs.fastrouter.ai/explore-features/decisions-models/decision-models)
+{% endupdate %}
+
+{% update date="2026-11-24" %}
+## Added Role-Based Access to Dashboard Data
+
+**Role-aware Dashboard views** — Dashboard, Cache, Compression, Activity and Trace data now follow each user's project role.&#x20;
+
+**Locked disabled keys** — Disabled API keys are clearly labeled in the Dashboard and can no longer be edited.
+{% endupdate %}
+
+{% update date="2026-11-17" %}
+## Smarter Deprecation Insights
+
+Insights into traffic and outdated configurations hitting deprecated virtual models.
+{% endupdate %}
+
+{% update date="2026-11-10" %}
+## Added ClickHouse as an Observability Destination
+
+**Stream logs to ClickHouse** — Send request logs to your own ClickHouse instance, alongside the existing Kafka support. Logs include latency, token usage, cost, and full request and response payloads.
+
+[https://docs.fastrouter.ai/explore-features/observability-destinations](https://docs.fastrouter.ai/explore-features/observability-destinations)
+{% endupdate %}
+
+{% update date="2026-11-03" %}
+## Redesigned Model Catalog with Side-by-Side Comparisons
+
+**Model Catalog redesign** — A cleaner catalog and restructured model pages make it faster to find the right model.
+
+**Compare models side by side** — Compare models directly from the catalog, with a dedicated page for each comparison.
+
+**Live discounts** — Time-bound provider discounts go live and expire automatically. The headline price always shows the lowest price after discount.
+
+[https://fastrouter.ai/models](https://fastrouter.ai/models)
+{% endupdate %}
+
+{% update date="2026-10-27" %}
+## Added Web Search Tool
+
+**Web Search server tool** — Give any model live web access. Use the provider's native search or pick Exa, Jina, Parallel or You.com.
+
+[https://docs.fastrouter.ai/explore-features/web-search](https://docs.fastrouter.ai/explore-features/web-search)
+{% endupdate %}
+
+{% update date="2026-10-20" %}
+## Added Optimization Settings
+
+**Optimization Settings** — Bundle flex tier, reasoning effort and prompt compression into one named, reusable setting. Apply it to a virtual model alias target, an API key or an eval run to lower cost per request with no code changes.
+
+**Visible on every request** — The Activity Log flyout shows which Optimization Setting was applied.
+
+[https://docs.fastrouter.ai/explore-features/optimization-settings](https://docs.fastrouter.ai/explore-features/optimization-settings)
+{% endupdate %}
+
+{% update date="2026-10-13" %}
+## Cleaner Activity Log & Dashboard Reporting
+
+**Retries grouped under the original request** — The Activity Log now shows one request with its retries nested underneath, instead of a separate row for each attempt.
+
+**Final outcomes only** — Dashboard charts count only final succeeded and failed requests. The Requests chart shows attempts and requests separately.
+{% endupdate %}
+
+{% update date="2026-10-06" %}
+## Added Zero Data Retention, Live Sessions & Multimodal Guardrails
+
+**Zero Data Retention** — Run sensitive workloads through FastRouter without your request or response content being retained.
+
+**Live Sessions API** — Run real-time sessions with OpenAI's GPT-live models through FastRouter.
+
+**Multimodal Guardrails** — Toxicity detection now covers images and video, both inputs and outputs, as well as text.
+{% endupdate %}
+
 {% update date="2026-09-29" %}
 ## Added TypeSafe Jev — Structured Evaluation
 
-**Structured Evaluation** — Evaluate text or structured JSON using TypeSafe’s Jev models through FastRouter. Send content alongside typed questions and get back structured, probability-calibrated answers instead of free-form text—ideal for classification, routing, moderation, and quality scoring..
+**Structured Evaluation** — Evaluate text or structured JSON using TypeSafe’s Jev models through FastRouter. Send content alongside typed questions and get back structured, probability-calibrated answers instead of free-form text—ideal for classification, routing, moderation, and quality scoring.
 {% endupdate %}
 
 {% update date="2026-09-23" %}
