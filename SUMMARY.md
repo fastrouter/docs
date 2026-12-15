@@ -25,6 +25,7 @@
 * [Prompt Optimizations](explore-features/prompt-optimizations.md)
 * [Prompt Compression](explore-features/prompt-compression.md)
 * [Prompt Caching](explore-features/prompt-caching.md)
+* [3D Model Generation](explore-features/3d-model-generation.md)
 * [Guardrails](explore-features/guardrails.md)
 * [Batch Processing](explore-features/batch-processing.md)
 * [Image Processing](explore-features/image-processing.md)
@@ -58,7 +59,7 @@
 
 * [skill](skill.md)
 
-## API REFERENCE
+## <i class="fa-code">:code:</i> API REFERENCE
 
 * [Chat Completions](api-reference/chat-completions.md)
 * [Responses](api-reference/responses.md)
