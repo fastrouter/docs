@@ -2,6 +2,7 @@
 description: >-
   Register any A2A agent once and call it with your FastRouter API key. Control
   access, pricing, rate limits and budgets for every agent in one place.
+icon: microchip-ai
 ---
 
 # Agent Registry
