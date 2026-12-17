@@ -51,6 +51,7 @@
   * [Images](explore-features/decisions-models/images.md)
   * [OpenAI Decisions: GPT-6 Luna](explore-features/decisions-models/openai-decisions-gpt-6-luna.md)
   * [TypeSafe SystemOne: Jev](explore-features/decisions-models/typesafe-systemone-jev.md)
+* [Agent Registry](explore-features/agent-registry.md)
 * [MCP Gateway](explore-features/mcp-gateway.md)
 * [Web Search](explore-features/web-search.md)
 * [Zero Data Retention](explore-features/zero-data-retention.md)
