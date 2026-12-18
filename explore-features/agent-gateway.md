@@ -5,11 +5,11 @@ description: >-
 icon: microchip-ai
 ---
 
-# Agent Registry
+# Agent Gateway
 
 ### Overview
 
-The Agent Registry lets you connect agents that support the Agent2Agent (A2A) protocol to FastRouter. You register an agent once using its agent card URL. Your team can then call it through the Chat Completions endpoint with their existing FastRouter API keys.
+The Agent Gateway lets you connect agents that support the Agent2Agent (A2A) protocol to FastRouter and call them with your existing FastRouter API keys. You add and manage agents in the **Agent Registry**, under **Setup → Agents** in the dashboard.
 
 An **agent card** is a JSON file published by an A2A agent. It describes the agent's name, skills, endpoint and supported authentication methods.
 
